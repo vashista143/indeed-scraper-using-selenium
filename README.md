@@ -1,54 +1,110 @@
-**Indeed Job Scraper using Selenium**
-A simple web scraping project built using Python, Selenium, and Pandas that extracts job listings from Indeed India based on a search query and saves the data into a CSV file.
+# Indeed Job Scraper using Selenium
 
-**📌 Project Overview**
-This script automates a browser using Selenium to scrape job postings from Indeed.
-It collects key job details such as role, company name, location, salary, and job link, and stores them in a structured CSV format for further analysis.
+A simple web scraping project built using **Python, Selenium, and Pandas** that extracts job listings from **Indeed India** based on a search query and saves the data into a CSV file.
 
-**🛠️ Technologies Used**
-Python
-Selenium WebDriver
-Pandas
-Google Chrome
-ChromeDriver
+---
 
-**📄 Data Extracted**
-The following fields are scraped for each job listing:
-Role
-Company
-Location
-Salary
-Job Link
+## 📌 Project Overview
 
-**📁 Output**
-The scraped data is saved as a CSV file:
+This script automates a browser using **Selenium** to scrape job postings from Indeed.
+
+It collects key job details such as:
+- Role
+- Company name
+- Location
+- Salary
+- Job link
+
+The extracted data is stored in a structured **CSV format** for further analysis.
+
+---
+
+## 🛠️ Technologies Used
+
+- Python  
+- Selenium WebDriver  
+- Pandas  
+- Google Chrome  
+- ChromeDriver  
+
+---
+
+## 📄 Data Extracted
+
+Each job listing contains the following fields:
+
+- Role  
+- Company  
+- Location  
+- Salary  
+- Job Link  
+
+---
+
+## 📁 Output
+
+The scraped data is saved as:
+
 indeed_jobs.csv
 
-**⚙️ Setup Instructions**
-Clone the repository
-Install required dependencies
-pip install selenium pandas
-Download and configure ChromeDriver compatible with your Chrome version
-Ensure ChromeDriver is added to your system PATH
+yaml
+Copy code
 
-**▶️ How to Run**
-Run the Python script:
+---
+
+## ⚙️ Setup Instructions
+
+1. Clone the repository  
+2. Install required dependencies  
+pip install selenium pandas
+
+yaml
+Copy code
+3. Download **ChromeDriver** compatible with your Chrome version  
+4. Add ChromeDriver to your system **PATH**
+
+---
+
+## ▶️ How to Run
+
+Run the script using:
+
 python scraper.py
+
+yaml
+Copy code
+
 After successful execution, the CSV file will be generated in the project directory.
 
-**🔍 Search Customization**
-You can change the job search keyword by modifying the query variable in the script:
+---
+
+## 🔍 Search Customization
+
+Modify the search keyword by changing the `query` variable:
+
 query = "mern stack developer"
 
-**⚠️ Disclaimer**
-This project is for educational purposes only.
-Please ensure you follow the website’s terms of service while scraping data.
+yaml
+Copy code
 
-**🚀 Future Enhancements**
-Pagination support
-Headless browser execution
-Export to database
-Docker and Selenium Grid integration
+---
 
-**👨‍💻 Author**
-****Vashista Dara****
+## ⚠️ Disclaimer
+
+This project is for **educational purposes only**.  
+Please ensure you comply with **Indeed’s terms of service** while scraping data.
+
+---
+
+## 🚀 Future Enhancements
+
+- Pagination support  
+- Headless browser execution  
+- Export to database  
+- Docker and Selenium Grid integration  
+
+---
+
+## 👨‍💻 Author
+
+**Vashista Dara**
